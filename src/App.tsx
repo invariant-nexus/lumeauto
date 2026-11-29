@@ -74,7 +74,7 @@ function Navigation() {
         <div className="flex items-center gap-3">
           {isHome ? (
             <a
-              href="https://invariant.tlid.io"
+              href="https://invariantnexus.com"
               style={{
                 display: 'inline-flex', alignItems: 'center', gap: '4px',
                 padding: '4px 10px', borderRadius: '999px',

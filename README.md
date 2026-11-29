@@ -39,7 +39,7 @@ Pushes to `main` deploy via Coolify → `lumeauto.tech`
 ## Related
 
 - [lumescan.tech](https://lumescan.tech) — Product landing page
-- [invariant.tlid.io](https://invariant.tlid.io) — Invariant Ecosystem hub
+- [invariantnexus.com](https://invariantnexus.com) — Invariant Ecosystem hub
 - [darkwavestudios.io](https://darkwavestudios.io) — DarkWave Studios parent site
 
 ## Legal

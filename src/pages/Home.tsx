@@ -524,7 +524,7 @@ export default function Home() {
         <CardCarousel gap="1.5rem" style={{ maxWidth: '1100px', margin: '0 auto' }}>
           {[
             { name: 'Lume Scan', desc: 'Professional OBD-II diagnostic scanner — 42 signals, predictive maintenance, fuel governance.', status: 'Live · From $9.99', statusColor: 'var(--accent-emerald)', icon: <Gauge size={20} />, url: 'https://lumescan.tech' },
-            { name: 'Invariant Ecosystem', desc: 'Unified ecosystem portal spanning Lume, Lume-V, AXIOM42, FLA, and Through The Veil.', status: 'Live', statusColor: 'var(--accent-emerald)', icon: <ShieldCheck size={20} />, url: 'https://invariant.tlid.io' },
+            { name: 'Invariant Ecosystem', desc: 'Unified ecosystem portal spanning Lume, Lume-V, AXIOM42, FLA, and Through The Veil.', status: 'Live', statusColor: 'var(--accent-emerald)', icon: <ShieldCheck size={20} />, url: 'https://invariantnexus.com' },
             { name: 'AXIOM42', desc: 'Deterministic knowledge architecture — 1,700+ compiled skills, sub-millisecond zero-hallucination responses.', status: 'Live', statusColor: 'var(--accent-emerald)', icon: <Cpu size={20} />, url: 'https://axiom42.com' },
             { name: 'Axiom Studio', desc: 'Multi-agent deterministic development environment governed by Lume-V with 13 specialized agents.', status: 'Live', statusColor: 'var(--accent-emerald)', icon: <Zap size={20} />, url: 'https://axiomstudio.dev' },
             { name: 'Lume Language', desc: 'Deterministic programming language compiling intent directly to verified runtime infrastructure.', status: 'Live', statusColor: 'var(--accent-emerald)', icon: <Activity size={20} />, url: 'https://lume-lang.com' },
@@ -576,7 +576,7 @@ export default function Home() {
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
           <h2 style={{ fontSize: '2rem', marginBottom: '1rem' }}>Part of Something Bigger</h2>
           <p className="text-muted" style={{ maxWidth: '600px', margin: '0 auto 2rem' }}>Lume Auto is the automotive arm of DarkWave Studios — a 46-service deterministic ecosystem spanning blockchain, AI, creative tools, and enterprise infrastructure.</p>
-          <a href="https://invariant.tlid.io" target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ padding: '1rem 2.5rem', fontSize: '1.05rem', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+          <a href="https://invariantnexus.com" target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ padding: '1rem 2.5rem', fontSize: '1.05rem', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
             Explore the Ecosystem <ArrowRight size={20} />
           </a>
         </motion.div>

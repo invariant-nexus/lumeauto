@@ -84,7 +84,7 @@ export default function Footer() {
         {/* Ecosystem */}
         <div className="flex flex-col gap-3">
           <h4 style={{ color: 'var(--text-main)', marginBottom: '0.5rem', fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '0.1em' }}>Ecosystem</h4>
-          <a href="https://invariant.tlid.io" target="_blank" rel="noreferrer" style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>Invariant Ecosystem</a>
+          <a href="https://invariantnexus.com" target="_blank" rel="noreferrer" style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>Invariant Ecosystem</a>
           <a href="https://axiom42.com" target="_blank" rel="noreferrer" style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>AXIOM42</a>
           <a href="https://axiomstudio.dev" target="_blank" rel="noreferrer" style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>Axiom Studio</a>
           <a href="https://lume-lang.com" target="_blank" rel="noreferrer" style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>Lume Language</a>
