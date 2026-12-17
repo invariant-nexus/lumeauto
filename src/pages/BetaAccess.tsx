@@ -7,7 +7,8 @@ import type { User } from '../lib/firebase';
 const WHITELISTED_EMAILS = [
   'barrycline33@gmail.com',
   'pcdirect97@gmail.com',
-  'cryptocreeper94@gmail.com',
+  'team@dwsc.com',
+  'gladevillej@gmail.com',
   'kathytidwell74@gmail.com'
 ];
 
