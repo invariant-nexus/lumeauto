@@ -5,13 +5,13 @@ interface RepoStats { name: string; stars: number; forks: number; watchers: numb
 interface ZenodoStats { total: number; latestTitle: string; latestDate: string }
 
 const REPOS = [
-  'cryptocreeper94-sudo/TrustGen-3D',
-  'cryptocreeper94-sudo/TrustVault',
-  'cryptocreeper94-sudo/TrustShield',
-  'cryptocreeper94-sudo/Axiom-Studio',
-  'cryptocreeper94-sudo/trust-layer-hub',
-  'cryptocreeper94-sudo/lumeauto',
-  'cryptocreeper94-sudo/lumescan',
+  'invariant-nexus/trustgen',
+  'invariant-nexus/TrustVault',
+  'invariant-nexus/TrustShield',
+  'invariant-nexus/AxiomStudio',
+  'invariant-nexus/trust-layer-hub',
+  'invariant-nexus/lumeauto',
+  'invariant-nexus/lumescan',
 ];
 
 const card: React.CSSProperties = {

@@ -16,13 +16,13 @@ export default function ContentTab() {
   ];
 
   const REPOS = [
-    { name: 'TrustGen 3D', url: 'https://github.com/cryptocreeper94-sudo/TrustGen-3D' },
-    { name: 'TrustVault', url: 'https://github.com/cryptocreeper94-sudo/TrustVault' },
-    { name: 'TrustShield', url: 'https://github.com/cryptocreeper94-sudo/TrustShield' },
-    { name: 'Axiom Studio', url: 'https://github.com/cryptocreeper94-sudo/Axiom-Studio' },
-    { name: 'Trust Layer Hub', url: 'https://github.com/cryptocreeper94-sudo/trust-layer-hub' },
-    { name: 'LumeAuto', url: 'https://github.com/cryptocreeper94-sudo/lumeauto' },
-    { name: 'LumeScan', url: 'https://github.com/cryptocreeper94-sudo/lumescan' },
+    { name: 'TrustGen 3D', url: 'https://github.com/invariant-nexus/trustgen' },
+    { name: 'TrustVault', url: 'https://github.com/invariant-nexus/TrustVault' },
+    { name: 'TrustShield', url: 'https://github.com/invariant-nexus/TrustShield' },
+    { name: 'Axiom Studio', url: 'https://github.com/invariant-nexus/AxiomStudio' },
+    { name: 'Trust Layer Hub', url: 'https://github.com/invariant-nexus/trust-layer-hub' },
+    { name: 'LumeAuto', url: 'https://github.com/invariant-nexus/lumeauto' },
+    { name: 'LumeScan', url: 'https://github.com/invariant-nexus/lumescan' },
   ];
 
   const card: React.CSSProperties = {
